@@ -1,0 +1,15 @@
+{
+  "pasta_entrada": "entrada",
+  "pasta_saida": "saida",
+  "nome_arquivo_saida": "analise_notas.xlsx",
+  "similaridade_minima": 75,
+  "minimo_caracteres_texto_direto": 300,
+  "max_paginas_texto_direto": 10,
+  "usar_ocr": true,
+  "usar_ocr_quando_sem_campos": true,
+  "max_paginas_ocr": 3,
+  "max_paginas_pdf_para_ocr": 20,
+  "idiomas_ocr": "por+eng",
+  "tesseract_cmd": "C:\\Users\\igor\\AppData\\Local\\Programs\\Tesseract-OCR\\tesseract.exe",
+  "dpi_ocr": 300
+}
